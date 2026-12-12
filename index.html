@@ -1,306 +1,333 @@
-
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#160e09">
-<title>ابنيها AI | استوديو صناعة الفيديو</title>
-<style>
-:root{--bg:#120b07;--panel:#21150e;--gold:#d9ad6b;--gold2:#f3d5a1;--cream:#fff2df;--muted:#c8b49d;--line:#624329}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 50% -15%,#56351c 0,var(--bg) 55%);color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
-.wrap{width:min(1080px,100%);margin:auto;padding:20px}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:8px 0 18px}
-.logo{font-size:25px;font-weight:900;color:var(--gold2)}
-.tag{display:inline-block;border:1px solid #8b653b;border-radius:99px;padding:4px 12px;color:var(--gold2);font-size:12px}
-.hero{text-align:center;padding:55px 12px 40px}
-.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.3;margin:15px 0;color:#ffe8c5}
-.hero p{color:var(--muted);max-width:700px;margin:12px auto 26px}
-.btn{display:inline-block;background:linear-gradient(120deg,#f4d49e,#b77b3c);color:#1b1008;text-decoration:none;font-weight:bold;padding:12px 24px;border-radius:12px;border:0;cursor:pointer;font-size:15px}
-.btn.secondary{background:transparent;color:var(--gold2);border:1px solid var(--line)}
-section{margin:34px 0}
-.section-title{text-align:center;color:var(--gold2);font-size:27px;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
-.card{background:linear-gradient(150deg,#2c1c11,#1a100a);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 12px 35px #0003}
-.card h3{color:#f4d19c;margin:0 0 8px}
-.muted{color:var(--muted);font-size:14px}
-.price{font-size:36px;color:var(--gold2);font-weight:bold}
-.field{display:block;width:100%;background:#130c08;border:1px solid #765533;color:#fff2df;border-radius:10px;padding:12px;margin:7px 0 16px;font:inherit}
-textarea.field{min-height:130px;resize:vertical}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.notice{background:#2b1c11;border-right:3px solid var(--gold);padding:13px 15px;border-radius:9px;color:var(--muted);font-size:13px}
-.plan .btn{width:100%;margin-top:10px}
-.preview{display:none;margin-top:18px;padding:17px;border:1px dashed #a77a46;border-radius:12px;background:#160e09}
-.preview.show{display:block}
-.preview strong{color:var(--gold2)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chip{border:1px solid #785631;border-radius:30px;padding:4px 10px;color:#f1d4a9;font-size:12px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.step{padding:15px;border:1px solid var(--line);border-radius:14px;background:#21150e}
-.step b{color:var(--gold2)}
-.footer{text-align:center;color:#9e8a73;border-top:1px solid #513820;padding:25px;margin-top:45px;font-size:13px}
-.status{margin:12px 0;color:var(--gold2);font-size:14px}
-@media(max-width:650px){.wrap{padding:15px}.nav{align-items:flex-start;flex-direction:column}.row,.steps{grid-template-columns:1fr}.hero{padding-top:35px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header class="nav">
-<div class="logo">ابنيها AI ✦</div>
-<span class="tag">استوديو صناعة الفيديو بالذكاء الاصطناعي</span>
-</header>
-
-<main>
-<div class="hero">
-<span class="tag">من فكرتك إلى مشهد مرئي</span>
-<h1>خلّي فكرتك<br>تصير فيديو</h1>
-<p>اكتب وصفك، اختر أسلوب الفيديو والصوت العربي، وجهّز طلبك من مكان واحد.</p>
-<a class="btn" href="#request">ابدأ بصناعة فيديو</a>
-<a class="btn secondary" href="#plans">شاهد الباقات</a>
-</div>
-
-<section>
-<h2 class="section-title">كل أنواع الفيديوهات في مكان واحد</h2>
-<div class="grid">
-<div class="card"><h3>🎬 سينمائي وواقعي</h3><div class="muted">مشاهد قصصية ولقطات درامية.</div></div>
-<div class="card"><h3>📢 إعلاني وتجاري</h3><div class="muted">إعلانات منتجات ومتاجر وخدمات.</div></div>
-<div class="card"><h3>📚 تعليمي ووثائقي</h3><div class="muted">شرح ومعلومات وعروض تعليمية.</div></div>
-<div class="card"><h3>🧸 كرتوني وثلاثي الأبعاد</h3><div class="muted">رسوم متحركة ومشاهد 3D.</div></div>
-<div class="card"><h3>📱 محتوى اجتماعي</h3><div class="muted">مقاطع قصيرة للمنصات الاجتماعية.</div></div>
-<div class="card"><h3>🎙️ تعليق صوتي عربي</h3><div class="muted">فصحى ولهجات عربية حسب المحرك المتاح.</div></div>
-</div>
-</section>
-
-<section>
-<h2 class="section-title">كيف تعمل الخدمة؟</h2>
-<div class="steps">
-<div class="step"><b>01 — اكتب الفكرة</b><div class="muted">اشرح المشهد الذي تريده.</div></div>
-<div class="step"><b>02 — اختر الشكل والصوت</b><div class="muted">حدد النوع والمدة والصوت.</div></div>
-<div class="step"><b>03 — تابع طلبك</b><div class="muted">سيُحفظ طلبك في حسابك.</div></div>
-</div>
-</section>
-
-<section id="account">
-<h2 class="section-title">حسابك في ابنيها AI</h2>
-<div class="card">
-<div id="authArea">
-<label>البريد الإلكتروني</label>
-<input id="email" class="field" type="email" autocomplete="email" placeholder="أدخل بريدك الإلكتروني">
-<label>كلمة المرور</label>
-<input id="password" class="field" type="password" autocomplete="current-password" placeholder="كلمة المرور">
-<div class="row">
-<button class="btn" type="button" onclick="signUp()">إنشاء حساب</button>
-<button class="btn secondary" type="button" onclick="signIn()">تسجيل الدخول</button>
-</div>
-</div>
-<div id="userArea" hidden>
-<p id="userEmail" class="muted"></p>
-<button class="btn secondary" type="button" onclick="signOut()">تسجيل الخروج</button>
-</div>
-<div id="authMessage" class="status" aria-live="polite"></div>
-</div>
-</section>
-
-<section id="plans">
-<h2 class="section-title">باقات الاشتراك</h2>
-<div class="grid">
-<div class="card plan"><h3>أسبوعي</h3><div class="price">$5</div><p>لمدة 7 أيام</p><div class="muted">وفق سياسة الاستخدام العادل.</div><a class="btn" href="#request" onclick="choosePlan('أسبوعي — 5$')">اختيار الباقة</a></div>
-<div class="card plan"><span class="tag">الأكثر اختياراً</span><h3>شهري</h3><div class="price">$15</div><p>لمدة 30 يوماً</p><div class="muted">وفق سياسة الاستخدام العادل.</div><a class="btn" href="#request" onclick="choosePlan('شهري — 15$')">اختيار الباقة</a></div>
-<div class="card plan"><h3>مدى الحياة</h3><div class="price">$25</div><p>دفعة واحدة</p><div class="muted">وفق سياسة الاستخدام العادل واستمرار الخدمة.</div><a class="btn" href="#request" onclick="choosePlan('مدى الحياة — 25$')">اختيار الباقة</a></div>
-</div>
-<p class="notice">الأسعار نموذج مبدئي وليست عملية شراء مفعّلة. لا توجد مدفوعات أو اشتراكات مفعّلة حالياً.</p>
-</section>
-
-<section id="request">
-<h2 class="section-title">جهّز طلب الفيديو</h2>
-<div class="card">
-<label for="idea">اشرح الفيديو الذي تريده</label>
-<textarea id="idea" class="field" placeholder="اكتب وصف الفيديو هنا..."></textarea>
-<div class="row">
-<div><label for="kind">نوع الفيديو</label>
-<select id="kind" class="field">
-<option>اختيار تلقائي حسب الوصف</option>
-<option>إعلاني / تسويقي</option><option>سينمائي واقعي</option>
-<option>قصة قصيرة</option><option>تعليمي / وثائقي</option>
-<option>كرتوني</option><option>ثلاثي الأبعاد 3D</option>
-<option>محتوى منصات اجتماعية</option>
-</select></div>
-<div><label for="duration">المدة المطلوبة</label>
-<select id="duration" class="field">
-<option value="30">30 ثانية</option><option value="60">60 ثانية</option>
-<option value="90">90 ثانية</option><option value="120">دقيقتان</option>
-</select></div>
-</div>
-<div class="row">
-<div><label for="voice">نوع الصوت العربي</label>
-<select id="voice" class="field">
-<option>عربي فصيح</option><option>عراقي</option><option>خليجي</option>
-<option>مصري</option><option>شامي</option><option>بدون تعليق صوتي</option>
-</select></div>
-<div><label for="tone">أسلوب الإلقاء</label>
-<select id="tone" class="field">
-<option>طبيعي وواضح</option><option>حماسي وإعلاني</option>
-<option>هادئ</option><option>وثائقي ورسمي</option><option>قصصي</option>
-</select></div>
-</div>
-<label for="plan">الباقة المطلوبة</label>
-<select id="plan" class="field">
-<option>لم أحدد بعد</option><option>أسبوعي — 5$</option>
-<option>شهري — 15$</option><option>مدى الحياة — 25$</option>
-</select>
-<button class="btn" type="button" onclick="saveRequest()">حفظ طلب الفيديو في حسابي</button>
-<div id="requestMessage" class="status" aria-live="polite"></div>
-<div id="preview" class="preview"></div>
-<p class="muted">حفظ الطلب لا يعني إنشاء الفيديو أو تفعيل اشتراك أو تحصيل أموال. خدمات الإنتاج والدفع ستُربط لاحقاً.</p>
-</div>
-</section>
-</main>
-<footer class="footer">© ابنيها AI — جميع الحقوق محفوظة</footer>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-const SUPABASE_URL = "https://qktqnwfhjlwcmgzprfdc.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_ctWg42lZniLcTSYB0JfcpA_1WxOlh0O";
-
-const client = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_PUBLISHABLE_KEY
-);
-
-function message(id, text) {
-  document.getElementById(id).textContent = text;
-}
-
-function choosePlan(value) {
-  document.getElementById("plan").value = value;
-}
-
-async function signUp() {
-  const email = document.getElementById("email").value.trim();
-  const password = document.getElementById("password").value;
-  if (!email || password.length < 8) {
-    message("authMessage", "أدخل البريد وكلمة مرور من 8 أحرف على الأقل.");
-    return;
-  }
-  message("authMessage", "جارٍ إنشاء الحساب...");
-  const {data, error} = await client.auth.signUp({email, password});
-  if (error) {
-    message("authMessage", "تعذر إنشاء الحساب: " + error.message);
-    return;
-  }
-  if (data.session) {
-    message("authMessage", "تم إنشاء الحساب وتسجيل الدخول.");
-  } else {
-    message("authMessage", "تم إنشاء الحساب. تحقق من بريدك لتأكيده ثم سجّل الدخول.");
-  }
-  await updateAuth();
-}
-
-async function signIn() {
-  const email = document.getElementById("email").value.trim();
-  const password = document.getElementById("password").value;
-  if (!email || !password) {
-    message("authMessage", "أدخل البريد الإلكتروني وكلمة المرور.");
-    return;
-  }
-  message("authMessage", "جارٍ تسجيل الدخول...");
-  const {error} = await client.auth.signInWithPassword({email, password});
-  if (error) {
-    message("authMessage", "تعذر تسجيل الدخول: " + error.message);
-    return;
-  }
-  message("authMessage", "تم تسجيل الدخول بنجاح.");
-  await updateAuth();
-}
-
-async function signOut() {
-  const {error} = await client.auth.signOut();
-  if (error) {
-    message("authMessage", "تعذر تسجيل الخروج: " + error.message);
-    return;
-  }
-  await updateAuth();
-}
-
-async function updateAuth() {
-  const {data} = await client.auth.getUser();
-  const user = data.user;
-  document.getElementById("authArea").hidden = !!user;
-  document.getElementById("userArea").hidden = !user;
-  document.getElementById("userEmail").textContent =
-    user ? "تم تسجيل الدخول بالبريد: " + user.email : "";
-}
-
-async function saveRequest() {
-  const {data: userData, error: userError} = await client.auth.getUser();
-  if (userError || !userData.user) {
-    message("requestMessage", "سجّل الدخول أولاً حتى تحفظ طلبك.");
-    document.getElementById("account").scrollIntoView({behavior:"smooth"});
-    return;
-  }
-
-  const idea = document.getElementById("idea").value.trim();
-  if (!idea) {
-    message("requestMessage", "اكتب وصف الفيديو أولاً.");
-    return;
-  }
-  if (idea.length > 5000) {
-    message("requestMessage", "الوصف طويل جداً. اختصره قليلاً.");
-    return;
-  }
-
-  const seconds = Number(document.getElementById("duration").value);
-  const request = {
-    user_id: userData.user.id,
-    prompt: idea,
-    video_type: document.getElementById("kind").value,
-    style: document.getElementById("tone").value,
-    voice: document.getElementById("voice").value,
-    duration_seconds: seconds
-  };
-
-  message("requestMessage", "جارٍ حفظ طلبك...");
-  const {error} = await client.from("video_requests").insert(request);
-
-  if (error) {
-    message("requestMessage", "لم يتم الحفظ: " + error.message);
-    return;
-  }
-
-  message("requestMessage", "تم حفظ طلبك في حسابك بنجاح. لم يبدأ إنشاء الفيديو بعد.");
-  makePreview();
-}
-
-function makePreview() {
-  const idea = document.getElementById("idea").value.trim();
-  if (!idea) return;
-  const fields = [
-    ["الوصف", idea],
-    ["النوع", document.getElementById("kind").value],
-    ["المدة", document.getElementById("duration").selectedOptions[0].text],
-    ["الصوت", document.getElementById("voice").value],
-    ["الإلقاء", document.getElementById("tone").value],
-    ["الباقة", document.getElementById("plan").value]
-  ];
-  const box = document.getElementById("preview");
-  box.innerHTML = "<strong>تفاصيل طلبك</strong><div class='chips'>" +
-    fields.map(x => "<span class='chip'>" + escapeHtml(x[0]) +
-    ": " + escapeHtml(x[1]) + "</span>").join("") + "</div>";
-  box.classList.add("show");
-}
-
-function escapeHtml(s) {
-  return String(s).replace(/[&<>"']/g, c => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  }[c]));
-}
-
-client.auth.onAuthStateChange(() => {
-  updateAuth();
-});
-updateAuth();
-</script>
-</body>
-</html>
+<!doctype html>  <html lang="ar" dir="rtl">  
+<head>  
+<meta charset="utf-8">  
+<meta name="viewport" content="width=device-width,initial-scale=1">  
+<meta name="theme-color" content="#160e09">  
+<title>ابنيها AI | استوديو صناعة الفيديو</title>  
+<style>  
+:root{--bg:#120b07;--panel:#21150e;--gold:#d9ad6b;--gold2:#f3d5a1;--cream:#fff2df;--muted:#c8b49d;--line:#624329}  
+*{box-sizing:border-box}  
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#56351c 0,var(--bg) 55%);color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.8}  
+.wrap{width:min(1080px,100%);margin:auto;padding:20px}  
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:8px 0 18px}  
+.logo{font-size:25px;font-weight:900;color:var(--gold2)}  
+.tag{display:inline-block;border:1px solid #8b653b;border-radius:99px;padding:4px 12px;color:var(--gold2);font-size:12px}  
+.hero{text-align:center;padding:55px 12px 40px}  
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.3;margin:15px 0;color:#ffe8c5}  
+.hero p{color:var(--muted);max-width:700px;margin:12px auto 26px}  
+.btn{display:inline-block;background:linear-gradient(120deg,#f4d49e,#b77b3c);color:#1b1008;text-decoration:none;font-weight:bold;padding:12px 24px;border-radius:12px;border:0;cursor:pointer;font-size:15px}  
+.btn.secondary{background:transparent;color:var(--gold2);border:1px solid var(--line)}  
+section{margin:34px 0}  
+.section-title{text-align:center;color:var(--gold2);font-size:27px;margin-bottom:20px}  
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}  
+.card{background:linear-gradient(150deg,#2c1c11,#1a100a);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 12px 35px #0003}  
+.card h3{color:#f4d19c;margin:0 0 8px}  
+.muted{color:var(--muted);font-size:14px}  
+.price{font-size:36px;color:var(--gold2);font-weight:bold}  
+.field{display:block;width:100%;background:#130c08;border:1px solid #765533;color:#fff2df;border-radius:10px;padding:12px;margin:7px 0 16px;font:inherit}  
+textarea.field{min-height:130px;resize:vertical}  
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}  
+.notice{background:#2b1c11;border-right:3px solid var(--gold);padding:13px 15px;border-radius:9px;color:var(--muted);font-size:13px}  
+.plan .btn{width:100%;margin-top:10px}  
+.preview{display:none;margin-top:18px;padding:17px;border:1px dashed #a77a46;border-radius:12px;background:#160e09}  
+.preview.show{display:block}  
+.preview strong{color:var(--gold2)}  
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}  
+.chip{border:1px solid #785631;border-radius:30px;padding:4px 10px;color:#f1d4a9;font-size:12px}  
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}  
+.step{padding:15px;border:1px solid var(--line);border-radius:14px;background:#21150e}  
+.step b{color:var(--gold2)}  
+.footer{text-align:center;color:#9e8a73;border-top:1px solid #513820;padding:25px;margin-top:45px;font-size:13px}  
+.status{margin:12px 0;color:var(--gold2);font-size:14px}  
+@media(max-width:650px){.wrap{padding:15px}.nav{align-items:flex-start;flex-direction:column}.row,.steps{grid-template-columns:1fr}.hero{padding-top:35px}}  
+</style>  
+</head>  
+<body>  
+<div class="wrap">  
+<header class="nav">  
+<div class="logo">ابنيها AI ✦</div>  
+<span class="tag">استوديو صناعة الفيديو بالذكاء الاصطناعي</span>  
+</header>  <main>  
+<div class="hero">  
+<span class="tag">من فكرتك إلى مشهد مرئي</span>  
+<h1>خلّي فكرتك<br>تصير فيديو</h1>  
+<p>اكتب وصفك، اختر أسلوب الفيديو والصوت العربي، وجهّز طلبك من مكان واحد.</p>  
+<a class="btn" href="#request">ابدأ بصناعة فيديو</a>  
+<a class="btn secondary" href="#plans">شاهد الباقات</a>  
+</div>  <section>  
+<h2 class="section-title">كل أنواع الفيديوهات في مكان واحد</h2>  
+<div class="grid">  
+<div class="card"><h3>🎬 سينمائي وواقعي</h3><div class="muted">مشاهد قصصية ولقطات درامية.</div></div>  
+<div class="card"><h3>📢 إعلاني وتجاري</h3><div class="muted">إعلانات منتجات ومتاجر وخدمات.</div></div>  
+<div class="card"><h3>📚 تعليمي ووثائقي</h3><div class="muted">شرح ومعلومات وعروض تعليمية.</div></div>  
+<div class="card"><h3>🧸 كرتوني وثلاثي الأبعاد</h3><div class="muted">رسوم متحركة ومشاهد 3D.</div></div>  
+<div class="card"><h3>📱 محتوى اجتماعي</h3><div class="muted">مقاطع قصيرة للمنصات الاجتماعية.</div></div>  
+<div class="card"><h3>🎙️ تعليق صوتي عربي</h3><div class="muted">فصحى ولهجات عربية حسب المحرك المتاح.</div></div>  
+</div>  
+</section>  <section>  
+<h2 class="section-title">كيف تعمل الخدمة؟</h2>  
+<div class="steps">  
+<div class="step"><b>01 — اكتب الفكرة</b><div class="muted">اشرح المشهد الذي تريده.</div></div>  
+<div class="step"><b>02 — اختر الشكل والصوت</b><div class="muted">حدد النوع والمدة والصوت.</div></div>  
+<div class="step"><b>03 — تابع طلبك</b><div class="muted">سيُحفظ طلبك في حسابك.</div></div>  
+</div>  
+</section>  <section id="account">  
+<h2 class="section-title">حسابك في ابنيها AI</h2>  
+<div class="card">  
+<div id="authArea">  
+<label>البريد الإلكتروني</label>  
+<input id="email" class="field" type="email" autocomplete="email" placeholder="أدخل بريدك الإلكتروني">  
+<label>كلمة المرور</label>  
+<input id="password" class="field" type="password" autocomplete="current-password" placeholder="كلمة المرور">  
+<div class="row">  
+<button class="btn" type="button" onclick="signUp()">إنشاء حساب</button>  
+<button class="btn secondary" type="button" onclick="signIn()">تسجيل الدخول</button>  
+</div>  
+</div>  
+<div id="userArea" hidden>  
+<p id="userEmail" class="muted"></p>  
+<button class="btn secondary" type="button" onclick="signOut()">تسجيل الخروج</button>  
+</div>  
+<div id="authMessage" class="status" aria-live="polite"></div>  
+</div>  
+</section>  <section id="plans">  
+<h2 class="section-title">باقات الاشتراك</h2>  
+<div class="grid">  
+<div class="card plan"><h3>أسبوعي</h3><div class="price">$5</div><p>لمدة 7 أيام</p><div class="muted">وفق سياسة الاستخدام العادل.</div><a class="btn" href="#request" onclick="choosePlan('أسبوعي — 5$')">اختيار الباقة</a></div>  
+<div class="card plan"><span class="tag">الأكثر اختياراً</span><h3>شهري</h3><div class="price">$15</div><p>لمدة 30 يوماً</p><div class="muted">وفق سياسة الاستخدام العادل.</div><a class="btn" href="#request" onclick="choosePlan('شهري — 15$')">اختيار الباقة</a></div>  
+<div class="card plan"><h3>مدى الحياة</h3><div class="price">$25</div><p>دفعة واحدة</p><div class="muted">وفق سياسة الاستخدام العادل واستمرار الخدمة.</div><a class="btn" href="#request" onclick="choosePlan('مدى الحياة — 25$')">اختيار الباقة</a></div>  
+</div>  
+<p class="notice">الأسعار نموذج مبدئي وليست عملية شراء مفعّلة. لا توجد مدفوعات أو اشتراكات مفعّلة حالياً.</p>  
+</section>  <section id="request">  
+<h2 class="section-title">جهّز طلب الفيديو</h2>  
+<div class="card">  
+<label for="idea">اشرح الفيديو الذي تريده</label>  
+<textarea id="idea" class="field" placeholder="اكتب وصف الفيديو هنا..."></textarea>  
+<div class="row">  
+<div><label for="kind">نوع الفيديو</label>  
+<select id="kind" class="field">  
+<option>اختيار تلقائي حسب الوصف</option>  
+<option>إعلاني / تسويقي</option><option>سينمائي واقعي</option>  
+<option>قصة قصيرة</option><option>تعليمي / وثائقي</option>  
+<option>كرتوني</option><option>ثلاثي الأبعاد 3D</option>  
+<option>محتوى منصات اجتماعية</option>  
+</select></div>  
+<div><label for="duration">المدة المطلوبة</label>  
+<select id="duration" class="field">  
+<option value="30">30 ثانية</option><option value="60">60 ثانية</option>  
+<option value="90">90 ثانية</option><option value="120">دقيقتان</option>  
+</select></div>  
+</div>  
+<div class="row">  
+<div><label for="voice">نوع الصوت العربي</label>  
+<select id="voice" class="field">  
+<option>عربي فصيح</option><option>عراقي</option><option>خليجي</option>  
+<option>مصري</option><option>شامي</option><option>بدون تعليق صوتي</option>  
+</select></div>  
+<div><label for="tone">أسلوب الإلقاء</label>  
+<select id="tone" class="field">  
+<option>طبيعي وواضح</option><option>حماسي وإعلاني</option>  
+<option>هادئ</option><option>وثائقي ورسمي</option><option>قصصي</option>  
+</select></div>  
+</div>  
+<label for="plan">الباقة المطلوبة</label>  
+<select id="plan" class="field">  
+<option>لم أحدد بعد</option><option>أسبوعي — 5$</option>  
+<option>شهري — 15$</option><option>مدى الحياة — 25$</option>  
+</select>  
+<button class="btn" type="button" onclick="saveRequest()">حفظ طلب الفيديو في حسابي</button>  
+<div id="requestMessage" class="status" aria-live="polite"></div>  
+<div id="preview" class="preview"></div>  
+<p class="muted">حفظ الطلب لا يعني إنشاء الفيديو أو تفعيل اشتراك أو تحصيل أموال. خدمات الإنتاج والدفع ستُربط لاحقاً.</p>  
+</div>  
+</section>  
+</main>  
+<footer class="footer">© ابنيها AI — جميع الحقوق محفوظة</footer>  
+</div>  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>  <script>  
+const SUPABASE_URL = "https://qktqnwfhjlwcmgzprfdc.supabase.co";  
+  
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_ctWg42lZniLcTSYB0JfcpA_1WxOlh0O";  
+  
+let client = null;  
+  
+function message(id, text) {  
+  const element = document.getElementById(id);  
+  if (element) element.textContent = text;  
+}  
+  
+function getClient() {  
+  if (client) return client;  
+  
+  if (!window.supabase) {  
+    throw new Error("تعذر تحميل مكتبة Supabase. حدّث الصفحة وحاول مجدداً.");  
+  }  
+  
+  const key = SUPABASE_PUBLISHABLE_KEY.trim();  
+  
+  if (key === "PUT_YOUR_PUBLISHABLE_KEY_HERE" || !key) {  
+    throw new Error("أضف مفتاح Supabase العام في مكانه داخل الملف أولاً.");  
+  }  
+  
+  if (!/^[\x21-\x7E]+$/.test(key)) {  
+    throw new Error("المفتاح يحتوي على أحرف غير صالحة. انسخه مجدداً من Supabase.");  
+  }  
+  
+  client = window.supabase.createClient(SUPABASE_URL, key);  
+  return client;  
+}  
+  
+function showError(id, error) {  
+  console.error(error);  
+  message(id, "حدث خطأ: " + (error.message || "تعذر إكمال العملية."));  
+}  
+  
+function choosePlan(value) {  
+  document.getElementById("plan").value = value;  
+}  
+  
+async function signUp() {  
+  try {  
+    const email = document.getElementById("email").value.trim();  
+    const password = document.getElementById("password").value;  
+  
+    if (!email || password.length < 8) {  
+      message("authMessage", "أدخل البريد وكلمة مرور من 8 أحرف على الأقل.");  
+      return;  
+    }  
+  
+    message("authMessage", "جارٍ إنشاء الحساب...");  
+    const {data, error} = await getClient().auth.signUp({email, password});  
+  
+    if (error) throw error;  
+  
+    if (data.session) {  
+      message("authMessage", "تم إنشاء الحساب وتسجيل الدخول.");  
+    } else {  
+      message("authMessage", "تم إنشاء الحساب. تحقق من بريدك لتأكيده ثم سجّل الدخول.");  
+    }  
+  
+    await updateAuth();  
+  } catch (error) {  
+    showError("authMessage", error);  
+  }  
+}  
+  
+async function signIn() {  
+  try {  
+    const email = document.getElementById("email").value.trim();  
+    const password = document.getElementById("password").value;  
+  
+    if (!email || !password) {  
+      message("authMessage", "أدخل البريد الإلكتروني وكلمة المرور.");  
+      return;  
+    }  
+  
+    message("authMessage", "جارٍ تسجيل الدخول...");  
+    const {error} = await getClient().auth.signInWithPassword({email, password});  
+  
+    if (error) throw error;  
+  
+    message("authMessage", "تم تسجيل الدخول بنجاح.");  
+    await updateAuth();  
+  } catch (error) {  
+    showError("authMessage", error);  
+  }  
+}  
+  
+async function signOut() {  
+  try {  
+    const {error} = await getClient().auth.signOut();  
+    if (error) throw error;  
+  
+    message("authMessage", "تم تسجيل الخروج.");  
+    await updateAuth();  
+  } catch (error) {  
+    showError("authMessage", error);  
+  }  
+}  
+  
+async function updateAuth() {  
+  try {  
+    const {data, error} = await getClient().auth.getUser();  
+    if (error) throw error;  
+  
+    const user = data.user;  
+    document.getElementById("authArea").hidden = !!user;  
+    document.getElementById("userArea").hidden = !user;  
+    document.getElementById("userEmail").textContent =  
+      user ? "تم تسجيل الدخول بالبريد: " + user.email : "";  
+  } catch (error) {  
+    console.error("Auth status:", error);  
+  }  
+}  
+  
+async function saveRequest() {  
+  try {  
+    const {data: userData, error: userError} = await getClient().auth.getUser();  
+  
+    if (userError || !userData.user) {  
+      message("requestMessage", "سجّل الدخول أولاً حتى تحفظ طلبك.");  
+      document.getElementById("account").scrollIntoView({behavior:"smooth"});  
+      return;  
+    }  
+  
+    const idea = document.getElementById("idea").value.trim();  
+  
+    if (!idea) {  
+      message("requestMessage", "اكتب وصف الفيديو أولاً.");  
+      return;  
+    }  
+  
+    if (idea.length > 5000) {  
+      message("requestMessage", "الوصف طويل جداً. اختصره قليلاً.");  
+      return;  
+    }  
+  
+    const request = {  
+      user_id: userData.user.id,  
+      prompt: idea,  
+      video_type: document.getElementById("kind").value,  
+      style: document.getElementById("tone").value,  
+      voice: document.getElementById("voice").value,  
+      duration_seconds: Number(document.getElementById("duration").value)  
+    };  
+  
+    message("requestMessage", "جارٍ حفظ طلبك...");  
+  
+    const {error} = await getClient().from("video_requests").insert(request);  
+    if (error) throw error;  
+  
+    message("requestMessage", "تم حفظ طلبك في حسابك بنجاح. لم يبدأ إنشاء الفيديو بعد.");  
+    makePreview();  
+  } catch (error) {  
+    showError("requestMessage", error);  
+  }  
+}  
+  
+function makePreview() {  
+  const idea = document.getElementById("idea").value.trim();  
+  if (!idea) return;  
+  
+  const fields = [  
+    ["الوصف", idea],  
+    ["النوع", document.getElementById("kind").value],  
+    ["المدة", document.getElementById("duration").selectedOptions[0].text],  
+    ["الصوت", document.getElementById("voice").value],  
+    ["الإلقاء", document.getElementById("tone").value],  
+    ["الباقة", document.getElementById("plan").value]  
+  ];  
+  
+  const box = document.getElementById("preview");  
+  box.innerHTML = "<strong>تفاصيل طلبك</strong><div class='chips'>" +  
+    fields.map(x => "<span class='chip'>" + escapeHtml(x[0]) +  
+    ": " + escapeHtml(x[1]) + "</span>").join("") + "</div>";  
+  box.classList.add("show");  
+}  
+  
+function escapeHtml(s) {  
+  return String(s).replace(/[&<>"']/g, c => ({  
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"  
+  }[c]));  
+}  
+</script>  </body>  
+</html>  
